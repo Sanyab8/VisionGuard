@@ -1,0 +1,32 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# JavaScript dependencies
+node_modules/
+dist/
+
+# Datasets
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+
+# Generated results and sample videos
+outputs/
+runs/
+*.mp4
+
+# Passwords and environment variables
+.env
+.env.*
+!.env.example
+
+# Logs and caches
+*.log
+.cache/

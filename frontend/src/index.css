@@ -1,0 +1,12 @@
+/* Include padding and borders when calculating element widths. */
+* {
+    box-sizing: border-box;
+}
+
+/* Apply the global page styling. */
+body {
+    margin: 0;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+}

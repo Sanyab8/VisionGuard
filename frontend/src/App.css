@@ -1,0 +1,83 @@
+/* Main application container */
+.dashboard {
+    max-width: 1200px;
+    margin: auto;
+    padding: 32px;
+}
+
+/* Main heading */
+header h1 {
+    font-size: 36px;
+    color: #60a5fa;
+    margin-bottom: 4px;
+}
+
+/* Cards and containers */
+.panel {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Stack the form elements vertically */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Input fields */
+input {
+    padding: 12px;
+    background: #0f172a;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 8px;
+}
+
+/* Analyze button */
+button {
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Disabled button during processing */
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Responsive grids */
+.stats,
+.visuals,
+.evidence-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(250px, 100%), 1fr)
+    );
+    gap: 16px;
+}
+
+/* Statistics */
+.stats strong {
+    font-size: 32px;
+    color: #60a5fa;
+}
+
+/* Images and videos fit inside their containers */
+img,
+video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Error messages */
+.error {
+    color: #f87171;
+}
